@@ -1,5 +1,7 @@
 [submodule ".registry"]
 	path = .registry
-	url = https://github.com/r-universe-org/cran-to-git
-	shallow = true
+	url = https://github.com/rht888666/rht888666.r-universe.dev
 	branch = HEAD
+[submodule "represolve"]
+	path = represolve
+	url = https://github.com/rht888666/represolve
